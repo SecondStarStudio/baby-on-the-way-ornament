@@ -25,3 +25,8 @@ The ornament shows a couple in Santa hats, a name on each hat, and "See you in [
 | `Baby on the Way Ornament Maker.html` | The whole maker in one file, works offline |
 | `How to use.txt` | Step-by-step instructions |
 | `web/` | The same maker as separate files for web hosting |
+
+## Credits and license
+
+- Fonts: Playpen Sans Bold (names and year) and Pacifico ("See you in"), both under the SIL Open Font License.
+- The ornament design, layout and Ornament Maker are by SecondStarStudio, licensed under Creative Commons Attribution-NonCommercial 4.0 (https://creativecommons.org/licenses/by-nc/4.0/).
