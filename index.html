@@ -18,7 +18,8 @@ p{margin:0}
 </head>
 <body>
 <style>
-main{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:100vh}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);min-height:100vh}
+.side{order:-1}
 .show{display:grid;place-items:center;padding:24px}
 canvas{display:block;height:min(88vh,1080px);max-width:100%;object-fit:contain;filter:drop-shadow(0 14px 18px #0007)}
 .side{background:var(--panel);padding:clamp(24px,5vw,64px);display:flex;flex-direction:column;justify-content:center;gap:20px}
@@ -31,7 +32,7 @@ button{min-height:54px;padding:10px 26px;border:0;border-radius:10px;background:
 button:disabled{opacity:.55;cursor:default}
 ol{margin:0;padding-left:1.3em;font-size:16px;color:var(--soft)}
 #status{font-weight:600;min-height:1.5em}
-@media(max-width:760px){main{grid-template-columns:minmax(0,1fr)}canvas{height:62vh}.show{padding:16px}.side{justify-content:start}}
+@media(max-width:760px){main{grid-template-columns:minmax(0,1fr)}.side{order:0}canvas{height:62vh}.show{padding:16px}.side{justify-content:start}}
 </style>
 <main>
   <div class="show"><canvas id="view" width="1030" height="1540" role="img" aria-label="Preview of the ornament with your names and year"></canvas></div>
